@@ -1,0 +1,21 @@
+package com.example.boafaqchatbot.nlp;
+
+public enum Intent {
+
+    TAUX_DEVISE,
+    CONVERSION_DEVISE,
+    VALIDATION_IBAN,
+    INFO_PAYS,
+    TIMEZONE,
+    LOCALISATION_AGENCE,
+    SIMULATION_CREDIT,
+
+    OUVERTURE_COMPTE,
+    VIREMENT,
+    BLOQUER_CARTE,
+    CARTE_BANCAIRE,
+    FRAIS,
+    CREDIT,
+
+    UNKNOWN
+}
